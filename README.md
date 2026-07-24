@@ -193,7 +193,7 @@ Sin necesidad de instalar aplicaciones adicionales.
 - React
 - Next.js
 - TypeScript
-- Tailwind CSS
+- CSS
 
 
 ## Backend y Base de Datos
