@@ -1,0 +1,24 @@
+# v0 sandbox internal files
+__v0_runtime_loader.js
+__v0_devtools.tsx
+__v0_jsx-dev-runtime.ts
+.snowflake/
+.v0-trash/
+.vercel/
+
+# Dependencias
+node_modules/
+
+# Next.js build
+.next/
+
+# Variables de entorno
+.env
+.env.*
+.env*.local
+
+# Archivos del sistema
+.DS_Store
+
+# Archivos temporales y logs
+*.log
